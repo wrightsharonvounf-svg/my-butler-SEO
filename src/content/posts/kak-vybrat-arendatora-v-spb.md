@@ -1,7 +1,7 @@
 ---
 title: "Как выбрать арендатора в СПб"
 description: "Как выбрать арендатора в СПб"
-pubDate: 2026-12-13
+pubDate: 2026-12-15
 cluster: profit
 ---
 
